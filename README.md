@@ -19,13 +19,6 @@
 
 工作台界面：
 ![image.png](https://raw.gitcode.com/user-images/assets/10279341/6059f75d-f069-4431-a1f3-d97b521e3566/image.png 'image.png')
-工作流管理界面：
-![image.png](https://raw.gitcode.com/user-images/assets/10279341/c4b48960-d4e4-4f80-a1de-0cdd469eb58c/image.png 'image.png')
-
-![image.png](https://raw.gitcode.com/user-images/assets/10279341/126d90ff-d903-4fb3-a45b-e05dc7837f99/image.png 'image.png')
-![image.png](https://raw.gitcode.com/user-images/assets/10279341/5b81fddb-353c-4a29-8725-57e4f314f2cc/image.png 'image.png')
-![image.png](https://raw.gitcode.com/user-images/assets/10279341/376238ef-7b6b-45ad-976b-99c0fa9649fe/image.png 'image.png')
-![image.png](https://raw.gitcode.com/user-images/assets/10279341/d9b51574-c7ce-45ff-88e0-fa23dd0aaefd/image.png 'image.png')
 
 发起审批:
 ![image.png](https://raw.gitcode.com/user-images/assets/10279341/683bd9f3-28c1-4ef1-8372-3628ffabf90e/image.png 'image.png')
