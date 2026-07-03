@@ -5,6 +5,8 @@
 体验地址:
 https://oa.doitinfo.com
 联系人:申先生 13764645922 ,体验账号:D20140806 ,密码:123456
+![image.png](https://raw.gitcode.com/user-images/assets/10279341/6059f75d-f069-4431-a1f3-d97b521e3566/image.png 'image.png')
+
 
 ### 细化功能如下
 ### 一、工作台
